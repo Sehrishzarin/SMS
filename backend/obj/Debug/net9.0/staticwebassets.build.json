@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "uIf45wzlOj3YNwdt3DCcvMTHSbPFQs72urtJA12dgxM=",
+  "Source": "EduManage.Api",
+  "BasePath": "_content/EduManage.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
